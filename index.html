@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Intermediate HTML/CSS/JS - Task 2</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1>Intermediate HTML, CSS, and JavaScript — Task 2</h1>
+      <nav>
+        <button data-target="form" class="navbtn active">Contact Form</button>
+        <button data-target="todo" class="navbtn">To-Do List</button>
+        <button data-target="gallery" class="navbtn">Image Gallery</button>
+        <button data-target="layout" class="navbtn">Responsive Layout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <!-- CONTACT FORM -->
+    <section id="form" class="panel active">
+      <h2>Create a Contact Form</h2>
+      <form id="contactForm" class="card" novalidate>
+        <div class="row">
+          <label>Full Name
+            <input type="text" id="name" required>
+            <div class="error" id="err-name"></div>
+          </label>
+          <label>Email
+            <input type="email" id="email" required>
+            <div class="error" id="err-email"></div>
+          </label>
+        </div>
+
+        <label>Message
+          <textarea id="message" rows="4" required></textarea>
+          <div class="error" id="err-message"></div>
+        </label>
+
+        <button class="btn" type="submit">Submit</button>
+        <div id="formMsg"></div>
+      </form>
+    </section>
+
+    <!-- TO-DO LIST -->
+    <section id="todo" class="panel">
+      <h2>Dynamic To-Do List</h2>
+      <div class="card">
+        <input id="todoInput" placeholder="Add task...">
+        <button id="addTodo" class="btn">Add</button>
+
+        <ul id="todoList" class="tasks"></ul>
+      </div>
+    </section>
+
+    <!-- IMAGE GALLERY -->
+    <section id="gallery" class="panel">
+      <h2>Dynamic Image Gallery</h2>
+      <div class="card">
+        <input id="imageTitle" placeholder="Image Title">
+        <input id="imageFile" type="file" accept="image/*">
+        <button id="addImage" class="btn">Upload</button>
+
+        <div id="galleryGrid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- RESPONSIVE LAYOUT -->
+    <section id="layout" class="panel">
+      <h2>Responsive Layout Using Flexbox & Grid</h2>
+      <div class="demo-layout card">
+        <div class="demo-nav">Navigation</div>
+        <div class="demo-main">
+          <div class="grid">
+            <div class="card small">Box 1</div>
+            <div class="card small">Box 2</div>
+            <div class="card small">Box 3</div>
+            <div class="card small">Box 4</div>
+          </div>
+        </div>
+        <aside class="demo-side card">Sidebar</aside>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
